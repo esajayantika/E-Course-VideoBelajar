@@ -1,3 +1,17 @@
+# EduCourse Video Belajar
+
+# Introduction
+Educourse is an edutech web application that provides a variety of online courses to support users in developing their skills and knowledge.
+
+Users can explore and enroll in courses that match their learning needs, while administrators can manage course content through dedicated admin-only controls.
+
+## Overview
+Access to learning opportunities can still be limited by geographical barriers, time constraints, and financial considerations. These challenges can make it difficult for individuals to develop new skills and pursue their desired career paths.
+
+Educourse was developed to address these challenges by providing a more flexible and accessible learning platform, allowing users to explore learning opportunities based on their individual needs and goals.
+
+This project was developed as part of the final assessment and graduation requirements of a Full Stack Web Developer Bootcamp, serving as a practical application of the technical skills and knowledge gained throughout the program.
+
 # Akses Web-App
 
 Web-app videobelajar bisa diakses di https://coursevideobelajar.vercel.app/
