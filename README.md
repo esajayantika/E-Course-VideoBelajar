@@ -41,3 +41,6 @@ This project was developed as part of the final assessment and graduation requir
 - Github : https://github.com/esajayantika
 - Linkedin : https://linkedin.com/in/i-putu-esa-jayantika
 
+**Related Repositories:**
+- [Frontend Repository](https://github.com/esajayantika/E-Course-VideoBelajar)
+- [Backend Repository](https://github.com/esajayantika/Educourse-Back-End)
